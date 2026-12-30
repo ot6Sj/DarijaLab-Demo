@@ -1,0 +1,98 @@
+﻿chemin,fonction,octets,sha256
+.dockerignore,Liste de fichiers autorisés pour la construction Docker,597,d05b49a8e76cf628195630ac8f7fb5c6d1a0548272de11cef5a3bb8b2186c66b
+.gitignore,"Exclusion des bases locales, secrets et environnements",114,191a10a5227c67d4582be42b4a7270f9685d401aea49454bca02ffdc14aa8f67
+assets/figures/01.png,Recherche · Cibles V4 et V5,70095,3aed2c32d40189fa4ca7c687cf0a86428de4af5a84061d015a21828518f20581
+assets/figures/02.png,Recherche · Formes ambiguës,138421,2a7e48d0c2bdf65fbfc0ca22207898482b67b6120ec4eab91f6a854b30728eb8
+assets/figures/03.png,Recherche · Modèles internes,154791,181c6b5960d556c8941273ab5563eeeebf152a57071440a72380a25a5d8dd89c
+assets/figures/04.png,Recherche · Mots inédits,155782,0a3a6d0be48fb3dcab2010b1e87d1a422147e61546d44c9128282ee6b3df0c85
+assets/figures/05.png,Recherche · Bascules,149761,6efbba680baec051bc3b6c8de8e5731719d9e7f8da8502ca48fbcc8aef50bd7d
+assets/figures/06.png,Recherche · Erreurs de frontière,159232,2b191f27202962c3ff02135eb8c7e2542e27917765bdafa8976581fd6bdd7e5d
+assets/figures/07.png,Recherche · BiLSTM,258918,9f364ef8e1721f3f16930a3bdf16765c859564a9a8c6314726693c9d5a04628e
+assets/figures/08.png,Recherche · CNN-BiLSTM,254186,d7c7d90e5356e90e271a4f2dcc20f869a44dffedc5cfde6e69978b5020fbfd83
+assets/figures/09.png,Recherche · Matrices de confusion,438270,46658666cb3984d49c1eddb4cb64d312f2cc68eb3a2802d6b0a4a197a9228352
+assets/figures/10.png,Recherche · Transitions CRF,68255,8b66274789105a8d44b8c0108914691ee3fe406879ef2984008676c71f4a79a3
+assets/figures/11.png,Recherche · Latence,171716,e90ef375da11932bdc3e5b6fec2fbf0df8d099fa6f5f4760e42c1af9cc5c4adb
+assets/figures/12.png,Recherche · Ablation,82534,86cfa430d7a51e225de945bdfae27502cd854e01dc39ad967f69101bddd765bf
+assets/figures/13.png,Recherche · Détection directe,109314,4f867823c79f889afa0450e935ab7e548d0ea40541a371d559d1ea4f1e308b3f
+assets/figures/14.png,Recherche · Intervalles humains,129703,1e8a850091c4c92d32f1b61af1f56eb93d34e4ce5b9441930387e7d8036e7d72
+assets/figures/15.png,Recherche · Taille des modèles,138874,42810155003025f19c9dd013d04c46c1d5b54ff29972f249077a3ed16cb498f2
+assets/figures/16.png,Recherche · Précision et rappel,176819,bb4a4f1ad0323a8c90fc912f2a4211618ac31ce5f70a2a50536e4056f8f33354
+backend/__init__.py,Espace de noms Python de backend,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+backend/app.py,API FastAPI et service du client compilé,4673,e128723beba376e686c592c1d05d743f227c082671dadbd6e053acedeac1e55d
+backend/service.py,"Inférence, comparaison et explication avec cache borné",5567,e31e23cb1f84c63a4bd1a47b47f074648c2497b2a2f0cd78399e446033df1882
+baseline.py,Règles et chargement des lexiques historiques,2763,f56eca1d5d01af1b9a82b9480faefd40590e2a9ba49dfdd1a22594e46932068d
+darija.csv,Formes du lexique darija,644263,a51ee67af4d03bd32e833777d25debaf94feb3a47ad8f54dab744113f7da67e3
+data/metrics.json,Indicateurs agrégés affichés dans Recherche,64466,11ddefb6c948119309c683f7814644fe375b58c5e1172d3f32e701578d3d39c1
+Dockerfile,Conteneur CPU avec sonde HTTP et processus sans privilèges,708,88180d2a3a3c4a509f7501725d96d05cac75880620372ebd75315e641ae68b73
+DODa-license.txt,Licence du lexique source DODa,1555,43c0c4559ddd73244cbdbc34f55feb8113fd985bcb1d6f1bff2f1d6f065d328c
+extra.csv,Compléments historiques du détecteur,875,dd76786265b79ba1afb3bf687def6d5fa133e16d07cf79fbf4a429ccd4618b15
+French-license.txt,Licence du dictionnaire français,2758,0c785aebc7aae8aa00b8163e9b3219a8785a9900b71e85475204e48a5651ced4
+french.csv,Formes du lexique français,2332484,1517c1765b7f427275ef0791836827e219dab2d8ce601df772812b9cb740a1f8
+frontend/dist/assets/ibm-plex-mono-latin-400-normal-DTeCSTVy.woff2,Police locale · ibm-plex-mono-latin-400-normal,14672,8e78b2a9c6e08d97f5a6b1a8a3d1fd6859ee314e52eb23e5097e108e41128dbc
+frontend/dist/assets/index-BdJY7Hhw.js,Client React compilé de production,759731,f6e20dbc334710dac6e592acb08b6d034755504a6cf2acefd6222a470a7ec0df
+frontend/dist/assets/index-DBfqtETs.css,Styles compilés de l’atelier,38383,dc881a739d661dbd02181418412e79f128deaad8ff07bacd65698944ac224ead
+frontend/dist/assets/instrument-serif-latin-400-italic-CuPPmNT2.woff2,Police locale · instrument-serif-latin-400-italic,21528,1390fab08978bbb86539e23ee56c5ce352d11527bf5d3e0d6807a3127801ccd0
+frontend/dist/assets/instrument-serif-latin-400-normal-BP8xaIMw.woff2,Police locale · instrument-serif-latin-400-normal,20436,5a55045f93edca727a5641d3bc408ef0a181f730d3a69dbd904c5f82ad3edb9b
+frontend/dist/assets/manrope-cyrillic-ext-wght-normal-5wSNVURq.woff2,Police locale · manrope-cyrillic-ext-wght-normal,2148,20d3721c5c944c7808bbbec21c2c7b7ffad356ce5ea1072a2d8697b51bacf731
+frontend/dist/assets/manrope-cyrillic-wght-normal-CxyjsQmI.woff2,Police locale · manrope-cyrillic-wght-normal,13676,b287fa8950a9aea1449d095c51ff15270517acad8397b4ccfa273932628426b5
+frontend/dist/assets/manrope-extra-wght-normal-3zZWPSWo.woff2,Police locale · manrope-extra-wght-normal,5868,3096b36f3af82e3eb695092eacbc4f4d521c25c30a19612734f00ec8b59b3531
+frontend/dist/assets/manrope-greek-wght-normal-v5EedjdI.woff2,Police locale · manrope-greek-wght-normal,8664,2e7fd7d72c7599f23eec789878f44ed01769d632fec10d12be6d003c87c2d4b1
+frontend/dist/assets/manrope-latin-ext-wght-normal-pZew50i2.woff2,Police locale · manrope-latin-ext-wght-normal,14432,e6764cc24e3edebb21b0d01d20bde9687fa1724c07be27c43f242645dce5b11c
+frontend/dist/assets/manrope-latin-wght-normal-DJf-PKTH.woff2,Police locale · manrope-latin-wght-normal-DJf,23588,8f0d4877beac82c6ff9ebc3ea7192e5e711aec7dd6dce36fb82f1461544c4a46
+frontend/dist/assets/manrope-vietnamese-wght-normal-DbIfQeFN.woff2,Police locale · manrope-vietnamese-wght-normal,7832,baec5db5c89d4a536a8d23f2d982e5cf34cd72b49aa0206d6fd6d7a39104a944
+frontend/dist/assets/noto-sans-arabic-arabic-wght-normal-BaBYvnU2.woff2,Police locale · noto-sans-arabic-arabic-wght-normal,162140,899a613561d969e720ee279c74fdc881bacad016e494ea350b5b3544c7d8abf1
+frontend/dist/assets/noto-sans-arabic-extra-wght-normal-BmTc0qi6.woff2,Police locale · noto-sans-arabic-extra-wght-normal,2856,a14e00d21f42eecfed6516725260f4e502267d8141860bfaaa92a2ebbe87fa99
+frontend/dist/assets/noto-sans-arabic-latin-ext-wght-normal-RuIB3EZm.woff2,Police locale · noto-sans-arabic-latin-ext-wght-normal,16204,712281189df36f873ca7ab923f96910ffd5211f6291e7e0e9cb4b46053f74a17
+frontend/dist/assets/noto-sans-arabic-latin-wght-normal-CnBP4ve9.woff2,Police locale · noto-sans-arabic-latin-wght-normal,31128,2deffd58a94bbcdc629582955483d63c1df642d68fb2fe18e59017e3a6c888bb
+frontend/dist/assets/noto-sans-arabic-math-wght-normal-ChZRwmWA.woff2,Police locale · noto-sans-arabic-math-wght-normal,22568,d95465a88fbd96290de222d5bb1125f91e786a2a348e5f48d8b28f53073baf7d
+frontend/dist/assets/noto-sans-arabic-symbols-wght-normal-DfzcXmM0.woff2,Police locale · noto-sans-arabic-symbols-wght-normal,14452,7fea34e303b4addc05cebd7bdf64ac8b3a1d9f64573bf4129f21ea62361ce8ee
+frontend/dist/atlas.svg,Illustration vectorielle de l’atelier,1843,ac7d575c1fc470172f3912ed6dee02d80a0fe2e31182d233fb6a2a4a68fa7e67
+frontend/dist/index.html,Point d’entrée du client React,456,0a4b2bc259aeb8252754b36e7ec1b57a1054a1231553b87556d6a24e274d1c3b
+frontend/dist/mark.svg,Marque et icône du site,286,59d3631f0a5b3d7246c6dcbd846e2b6281922ab1dcd75b11ad0e2cb0c4077b68
+frontend/dist/tile.svg,Motif géométrique de la charte visuelle,299,5fa9db7df9641617022eabbeed81a7f885b3ea939078678b96a79ddba85ed847
+lookup.py,Détecteur E0 V3.1 et contractions,2738,f6073f342d9d31592118e2acaf684e7ffa7de81325180c34554dfa58d2ded46c
+MANIFEST.csv,"Inventaire du paquet, sans auto-empreinte",,
+models/e1_logistic.joblib,E1V4 · modèle ajusté et représentation des indices,298561,f4938b408a7b160467eebe76fc1d419eb20cb332b4f984983dc4863ac8640599
+models/e2_svm.joblib,E2V4 · modèle ajusté et représentation des indices,391856,1041c1a02f1958a7662e0b945a40062f1957e835935d5924d3cdbfa067265bcf
+models/e3_context.joblib,E3V4 · modèle ajusté et représentation des indices,2229066,ccc0e41df082618d555f28310784b64101a8c0ed5442a91f30c7c82ddcf73047
+models/e3b_hybrid.joblib,E3BV4 · modèle ajusté et représentation des indices,2232500,9a799d12e283b62d30f127994900b5e18b649b1a26cf83b13d8d063f3920f21f
+models/lock.json,Références SHA-256 des 19 artefacts appris,1510,c25ba081c172b9fadd8b43a36fcb4384d552a667c4cdf69ab210887711fa70f1
+models/sequence_models/E4V4.joblib,E4V4 · modèle ajusté et représentation des indices,169931,b4ac86e8536cd3b07c750d60a80056b6c1d806600537bbf413bb4cc20fc8031c
+models/sequence_models/E4V5.joblib,E4V5 · modèle ajusté et représentation des indices,211345,04ae798706d389d936716dcc02fb8fb8f12207e95d57d329e7806dd85475f0d1
+models/sequence_models/E5V4.pt,E5V4 · paramètres et vocabulaires,4740239,e50b7a4d05d7637331c55e5afef052e6fe8b67c8e5309963929e5c569672025c
+models/sequence_models/E5V5.pt,E5V5 · paramètres et vocabulaires,4787087,fa676a4c7b979ed2761ab3d2daf3c7a9697c0dd7e95c0cc0d4e246f8efff01fc
+models/sequence_models/E6V4.pt,E6V4 · paramètres et vocabulaires,4839397,a65c982cadf41f1c5c6cb3dafe049b2d4adca11b7778c32c831fd32d4bf9a5f9
+models/sequence_models/E6V5.pt,E6V5 · paramètres et vocabulaires,4886245,6aed96a29ab4bb7719ac8bf41bee48c20157b52ef60f1de25dd8208d500a29a9
+models/sequence_models/E6V5_43.pt,E6V5_43 · paramètres et vocabulaires,4886829,86f4afe8534db9a29edd8a0e15ca80811e3d3a3e6670b74d2ac97125d0c6c5e3
+models/sequence_models/E7V5.pt,E7V5 · paramètres et vocabulaires,4787337,a1732c835edd97fc867c025ea41ff778877c910eefee74c70ddf52969ef5cf15
+models/sequence_models/E8V4.joblib,E8V4 · modèle ajusté et représentation des indices,7360048,f13113e23faa20c2eba93ba241e0253d953127b853812d0875b380956f5f9610
+models/sequence_models/E8V5.joblib,E8V5 · modèle ajusté et représentation des indices,7790240,79ecfbe7e4107f57458dfef9db7902ce2444e507664b1a41ca5ad9318ea76b3e
+models/sequence_models/UNIV5.pt,UNIV5 · paramètres et vocabulaires,4698231,d95ed8fdc06f234c28535e7a958e4072225f0fe2b50df88c5d5bec7495a1d606
+models/v5/e1_logistic.joblib,E1V5 · modèle ajusté et représentation des indices,567091,521bc74469f85a23c56dd3f9c494b3c12098efc921435c808c7a4b5a82ead2cc
+models/v5/e2_svm.joblib,E2V5 · modèle ajusté et représentation des indices,690132,a91295053cc46a33ef7390c0ff9f946ebfd0387a4f232d0e63136f8492e23658
+models/v5/e3_context.joblib,E3V5 · modèle ajusté et représentation des indices,4671075,e03c1849b7a5e8fda50e7aa15f956baa912741588ac9781fab0c12c9813876b9
+models/v5/e3b_hybrid.joblib,E3BV5 · modèle ajusté et représentation des indices,4669603,1dc171b369c3e144dba28fdf43da5134dbdb8c58e2eda0fb97b47413f53ef3de
+README.md,"Installation, exploitation et limites scientifiques",7281,664f12247adeaa6fed055e3a012e624cdfa63bf0e1278d9114891e2817d0bf67
+requirements.txt,Versions des dépendances Python CPU,799,607c1835f93d48b8528152838c19bc882896ecd65076b89a8b1d0f42a4efdfc5
+run.py,"Lancement Uvicorn, port et ouverture du navigateur",1192,fed566c7ec48fc49508418bb7f1eaa5ca998a8d22235a55e0b9919f9ba9f18d4
+scripts/__init__.py,Espace de noms Python de scripts,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+scripts/chain7.py,Décodage Viterbi de E7,675,6fa92747d236d44c5de34f2b04b2d48297df958f40b871f6feae38bfa197545d
+scripts/direct8.py,Indices adjacents et scores de bascule E8,726,04aff21e51295ebed206643871304b0161bd5a8a619458b37d55c213325173b4
+scripts/linear5.py,"Accès aux modèles, segments CRF et indices hybrides",893,e12be05f87cddc9ffef749cd23c9caf9a05a4f0b0c78d8e9d56fadb5209320a4
+scripts/neural5.py,Chargement CPU et inférence des réseaux,3140,61bd625609f5d466ad0e788fc95f198f5fb8b54415d5b00ab360ef5708b76e54
+setup.bat,Installation Windows isolée et vérifications,742,ebb4e0299890d396ef53b6ecc05782bd9335a7157916bb54858100130e0f78a9
+shared.csv,Formes lexicales partagées,7309,d435be2358080fb0b58a425328aa428c93bcafaf53421125045e8a04166f101d
+src/__init__.py,Espace de noms Python de src,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+src/ml.py,Fenêtres et transformations des pipelines enregistrés,3049,61c23054b2b5f4bbe78805467dfc3756660aec464a36cfc965cb066433ffeb2b
+src/ml_evaluation.py,Proportions et localisation des bascules,611,3d1c8f6fe0002d4c3928a2bf24c4ecd813d55bdb76214b178568e6f90da01437
+src/ml_predictor.py,Découpage et contributions linéaires,924,5b633a6966b3b79cfcf4e278debd7c6c408287077d4ea0515b938fb2fe7cf1f6
+src/normalization.py,Variantes Arabizi et normalisation du mot,1340,15cc35162900cf1e63a6b664a38d5da080bbad40a7cf038d172082eba065bc8b
+start.bat,Démarrage Windows local,240,696dca04507c9efc62a08e98fc52e5f2152ca2e4896897c92c3b7b2012b9c003
+studio/__init__.py,Espace de noms Python de studio,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+studio/app.js,Interactions et saisie du studio local,16754,175fd410097983aae9e93a7ed3129549bfb91d2c8103a7fa2a293419a3de902c
+studio/index.html,Écran local de démonstration sans données initiales,6625,49b239e275530ce10c13382bd0a49b47a5ad6eefb9072fe272050dfcbae47153
+studio/server.py,Routes locales du studio intégré,2964,0d6c5c3d7753ee0581254f58ccd88f0fb420e1cd061ccb979b05fed9925407bb
+studio/storage.py,Création et persistance SQLite hors du corpus historique,10171,fc8a1a5d5fee8192092f3b2c9a6df31c24db02da40d103a002bd9aae16eca0bc
+studio/style.css,Thème du studio,6120,f471389cbeeed7f3c99f1230b903a48d3476746f9c6603f5d4a344893394e13b
+THIRD_PARTY.txt,Licences et crédits des composants web intégrés,174392,c57f5614b806c83e35472939c0a5a7560501da1cbc329da6e021a4a165ac9518
+v3.py,"N-grammes, similarité et contexte historique",4885,6318ef4d41dc755228f618967d04091fb5a933d7772f68fd4a057882ceb8e26d

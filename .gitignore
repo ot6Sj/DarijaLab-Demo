@@ -1,0 +1,14 @@
+.venv/
+runtime/
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db
+*.log
+*.zip
+.env*
+*.pem
+*.key
+.idea/
+.vscode/
+node_modules/

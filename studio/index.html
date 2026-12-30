@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DarijaLab — Annotation Studio</title><link rel="stylesheet" href="/studio/style.css"><script defer src="/studio/app.js"></script></head>
+<body>
+<header><div class="wrap header">
+<div class="brand"><svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="11" fill="#63ebbf"/><path d="M10 10h8a8 8 0 0 1 0 16h-8V10zm6 5v6" stroke="#09251e" stroke-width="3.4" stroke-linecap="round"/></svg>
+<div>DarijaLab<small>Annotation Studio</small></div></div>
+<nav><button data-page="work" class="on">Annotation</button><button data-page="list">Mes phrases</button><button data-page="stats">Statistiques</button><button data-page="add">Ajouter des phrases</button><button data-page="exports">Exports</button></nav>
+<button id="help">Guide <kbd>H</kbd></button></div></header>
+<main class="wrap">
+<div class="row toolbar"><select id="collection" aria-label="Collection"><option value="messages">Messages de démonstration</option></select>
+<div class="row"><span id="saved" role="status">Chargement…</span><button id="practice">Tutoriel</button><button id="keys">Raccourcis</button><button id="focus" title="Échap pour sortir">⛶ &nbsp; Concentration</button></div></div>
+<section id="work">
+<div id="empty" class="panel" hidden>Aucune phrase dans cette collection. <button data-page="add">Ajouter des phrases</button></div>
+<div id="workspace" hidden>
+<div id="lesson" class="row" hidden><span>Entraînement · Utilisez 1 à 5, puis Entrée. Les essais ne sont pas enregistrés.</span><button id="leave">Quitter le tutoriel</button></div>
+<div class="panel progress"><div class="row"><strong id="number"></strong><span id="percent"></span></div>
+<progress max="100" value="0" id="bar"></progress><div id="counts" class="row"></div></div>
+<div class="panel editor">
+<div class="row actions"><span class="eyebrow">Phrase à annoter</span><div class="row"><button id="prev">← Précédente</button><button id="flag">⚑ Signaler <kbd>F</kbd></button><button id="issue">Découpage incorrect</button><button id="note">Commenter</button></div></div>
+<p id="phrase" dir="auto"></p><div id="warnings"></div>
+<div class="row tokenline"><span id="position"></span><span id="filled"></span></div>
+<div id="tokens"></div>
+<div id="labels"></div>
+<div class="row bottom"><div class="row"><button id="undo">↶ Annuler</button><button id="redo">↷ Rétablir</button><button id="pass">Passer le token <kbd>Espace</kbd></button></div><div class="row"><button id="skip">Plus tard <kbd>S</kbd></button><button id="validate" class="primary">Valider et continuer <kbd>↵</kbd></button></div></div>
+</div>
+<div class="footer row"><span><kbd>←</kbd> <kbd>→</kbd> Parcourir les tokens &nbsp; · &nbsp; <kbd>Ctrl Z</kbd> Annuler &nbsp; · &nbsp; <kbd>Ctrl S</kbd> Sauvegarder</span><span>Stockage local · SQLite</span></div>
+</div></section>
+<section class="panel" id="list" hidden><div class="row"><h2>Mes phrases</h2><select id="filter"><option value="all">Toutes</option><option value="todo">À terminer</option><option value="done">Validées</option><option value="flag">Signalées</option><option value="skip">Reportées</option><option value="issue">Découpage à revoir</option><option value="risk">Découpage à vérifier</option></select></div><div id="queue"></div></section>
+<section id="stats" class="panel" hidden><h2>Statistiques</h2><p>Les calculs linguistiques concernent uniquement les phrases validées. Les tokens non binaires interrompent les bascules.</p><div id="metrics"></div><div id="chart"></div><div id="examples"></div><button id="review">Voir les signalements</button></section>
+<section id="add" class="panel" hidden><h2>Ajouter des phrases</h2><p>Uniquement des messages anonymisés et autorisés. Le traitement reste sur cet ordinateur. Les doublons sont ignorés à l’import.</p><p>Collez une phrase par ligne ou sélectionnez un fichier UTF-8 TXT ou CSV avec une colonne « phrase », « texte », « sentence » ou « message ».</p><input type="file" id="file" accept=".txt,.csv"><textarea id="lines" rows="8" placeholder="Une phrase par ligne…"></textarea><button id="import" class="primary">Importer dans les messages supplémentaires</button><p id="result"></p></section>
+<section id="exports" class="panel" hidden><h2>Exports et sauvegardes</h2><p>Collection active uniquement. Le fichier de référence contient les phrases validées sans signalement. Les exports contiennent les identifiants originaux. Pour conserver une annotation à l’aveugle, attendez la fin avant de les consulter.</p><div id="downloads"></div><hr><button id="backup">Sauvegarder la base</button> <button id="freeze" class="primary">Finaliser le benchmark</button><h3>Versions figées</h3><div id="versions"></div></section>
+</main>
+<dialog id="modal"><div class="row"><h2 id="title"></h2><button id="close" aria-label="Fermer">✕</button></div><div id="body"></div></dialog>
+<template id="guide">
+<p>Lisez toute la phrase. Choisissez la langue du token en contexte, sans corriger son orthographe.</p>
+<h3 class="DAR">1 · DAR — Darija</h3>Darija latine, chiffres Arabizi et emprunts intégrés à l’usage marocain. Exemples : wach, bghit, 3andi, 5asni, mzyan, ghda, fin, dyal, bikhir, ma3rftch, wlahila, tomobil.
+<h3 class="FR">2 · FR — Français</h3>Français reconnaissable, même familier ou sans accents. Exemples : projet, examen, présentation, presentation, demain, voiture, livraison, possible, étudiant.
+<h3 class="MIX">3 · MIX — Mot hybride</h3>Un seul mot comporte une base française et une marque marocaine productive. Cas possibles selon le contexte : kanconnecta, npartagi, katvalidi, kanorganizi. Un emprunt établi comme tomobil peut rester DAR.
+<h3 class="AMB">4 · AMB — Ambigu</h3>Les deux lectures restent plausibles après examen de toute la phrase. Pour une hésitation personnelle, signalez plutôt la phrase et revenez-y.
+<h3 class="OTHER">5 · OTHER — Autre</h3>Nombre seul, ponctuation, emoji, URL, nom propre ou langue tierce.
+<h3>Le contexte décide</h3>
+<p>La voiture est rouge → la FR<br>La ma bghitch → la DAR<br>Ma voiture → ma FR<br>Ma 3reftch → ma DAR<br>Fin mchiti → fin DAR<br>La fin du projet → fin FR</p>
+<p>Si le découpage pose problème, utilisez « Découpage incorrect » et laissez une note. La phrase sera retirée de la référence jusqu’à résolution.</p>
+</template>
+<div id="toast" role="status" hidden></div></body></html>

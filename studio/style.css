@@ -1,0 +1,37 @@
+*{box-sizing:border-box} [hidden]{display:none!important}
+:root{color-scheme:dark;--bg:#0b1019;--card:#131b29;--line:#28344a;--muted:#a2b1c7;--ink:#edf3fe;--mint:#63ebbf}
+body{margin:0;background:radial-gradient(ellipse at 50% -30%,#1c2d44,transparent 66%),var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,sans-serif;min-height:100vh}
+.wrap{max-width:1260px;width:94%;margin:auto}header{background:#0c121ee6;border-bottom:1px solid var(--line)}
+.row,.header,.brand,nav,.footer,#downloads{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.row,.header{justify-content:space-between}.header{min-height:80px;padding:12px 0}.brand{font-weight:750;font-size:19px;line-height:1.25}.brand small{display:block;font-size:12px;color:var(--muted);font-weight:500}
+button,select,input,textarea,a{font:inherit;color:inherit;border:1px solid var(--line);border-radius:10px;background:#192336;cursor:pointer;padding:10px 15px;font-size:14px;font-weight:550;transition:background .12s,border-color .12s}
+button:hover,a:hover{background:#23334a;border-color:#627796}button:focus-visible,a:focus-visible{outline:2px solid var(--mint)}button:disabled{opacity:.42;cursor:default}
+nav button{border:0;background:none;color:var(--muted)}nav .on,button.on{background:#173e38;color:var(--mint)}.toolbar{padding:24px 0 18px}select{background:#121b2b}
+#saved,#percent{color:var(--mint);font-size:14px;margin-right:6px}#saved.error,#warnings,.alert{color:#ffc375}kbd{font:600 12px "Segoe UI";padding:2px 6px;border-radius:5px;border:1px solid #ffffff30;background:#ffffff0a;color:inherit}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:19px;padding:28px 32px;box-shadow:0 16px 45px #0002;margin-bottom:18px}
+.progress{padding:18px 30px}progress{appearance:none;border:0;width:100%;background:#273348;border-radius:8px;height:7px;margin:13px 0;display:block;overflow:hidden}progress::-webkit-progress-bar{background:#273348}progress::-webkit-progress-value{background:var(--mint);border-radius:8px}
+#counts,.tokenline,.footer,.eyebrow,p:not(#phrase){color:var(--muted)}#counts,.footer,.tokenline{font-size:14px}.footer{padding:0 3px 24px}
+.actions button{font-size:13px;padding:7px 11px}.eyebrow{text-transform:uppercase;font-weight:650;font-size:12px;letter-spacing:1.6px}
+#phrase{font-size:clamp(24px,2.5vw,36px);font-weight:600;letter-spacing:-.5px;line-height:1.36;white-space:pre-wrap;overflow-wrap:anywhere;margin:22px 0}
+#phrase mark{color:inherit;background:transparent;border-bottom:3px solid var(--mint)}
+#tokens,#labels{display:flex;flex-wrap:wrap;gap:11px;margin:13px 0 32px}.tokenline{margin-top:22px}
+.DAR{--c:#60e5ab}.FR{--c:#71afff}.MIX{--c:#c39aff}.AMB{--c:#ffaf64}.OTHER{--c:#b7c1d1}
+h3{color:var(--c,var(--ink))}#tokens button,#labels button{background:color-mix(in srgb,var(--c,#687d99) 8%,#111925);border-color:color-mix(in srgb,var(--c,#687d99) 37%,#121a28);position:relative}
+#tokens button{font-size:20px;min-width:65px;max-width:100%;overflow-wrap:anywhere;padding:11px 18px 9px;border-radius:13px;color:var(--c,var(--ink))}
+#tokens small{display:block;color:var(--c,var(--muted));font-size:11px;letter-spacing:1px;margin-top:4px}
+#tokens button.active{outline:2px solid var(--mint);outline-offset:3px;background:#1d3539;box-shadow:0 0 24px #52ffd418}
+#labels{display:grid;grid-template-columns:repeat(5,1fr);margin-bottom:24px}#labels button{text-align:left;padding:15px 16px;color:var(--c);font-size:20px;font-weight:750}
+#labels button:hover,#tokens button:hover{border-color:var(--c,var(--mint));background:color-mix(in srgb,var(--c,#688) 19%,#111925)}
+#labels span{display:block;font-size:14px;color:#d4dfef;font-weight:500}#labels kbd{float:right;font-size:15px}
+.bottom{padding-top:22px;border-top:1px solid var(--line)}button.primary{background:var(--mint);border-color:var(--mint);color:#09251e;font-weight:700}button.primary:hover{background:#a2ffdd}
+.primary kbd{border-color:#12594255}h2{margin:0 0 10px}#lesson{color:var(--mint);margin-bottom:10px}
+dialog{padding:24px;width:min(620px,94%);max-height:88vh;color:var(--ink);background:#141e2e;border:1px solid #405471;border-radius:18px}dialog::backdrop{background:#050910ba;backdrop-filter:blur(5px)}
+dialog label{display:block;margin:10px 0}dialog input{width:100%}textarea{display:block;cursor:text;width:100%;margin:15px 0;resize:vertical}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#e1fff5;color:#07332a;font-weight:600;border-radius:12px;padding:12px 22px;z-index:5;box-shadow:0 8px 35px #0005}
+#queue button{display:grid;text-align:left;grid-template-columns:65px 1fr 175px;width:100%;margin:7px 0;gap:10px;overflow-wrap:anywhere}
+#metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}#metrics div{padding:16px;background:#0e1521;border-radius:12px;color:var(--muted)}#metrics strong{display:block;font-size:26px;color:white}
+#chart{margin:22px 0}#chart button{display:grid;grid-template-columns:90px 1fr 150px;width:100%;margin:6px 0;color:var(--c);align-items:center}#chart i{background:var(--c);height:10px;border-radius:4px}
+#examples,#versions{overflow-wrap:anywhere;max-height:300px;overflow:auto}#downloads a{color:var(--mint);text-decoration:none}hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+.focus header,.focus .toolbar,.focus .actions,.focus .bottom,.focus .footer,.focus #counts,.focus #lesson{display:none}.focus main{padding-top:6vh;max-width:1100px}
+@media(max-width:950px){.panel{padding:18px}.header nav{order:3;width:100%;gap:3px}#labels{grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}button,select{font-size:13px;padding:8px;max-width:100%}#labels button{padding:11px}#tokens{margin-bottom:22px}#queue button{grid-template-columns:35px 1fr 95px}#chart button{grid-template-columns:63px 1fr 110px}}
+@media(max-height:800px){.toolbar{padding:12px 0}.header{min-height:60px}.panel{padding:15px 22px;margin-bottom:12px}#phrase{margin:12px 0;font-size:27px}#tokens{margin-bottom:19px}.bottom{padding-top:12px}.tokenline{margin-top:13px}#labels{margin-bottom:15px}#labels button{padding:10px 15px}}
